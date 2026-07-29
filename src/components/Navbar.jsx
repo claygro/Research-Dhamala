@@ -33,7 +33,9 @@ const Navbar = () => {
                 </a>
               ))}
               <button className="bg-orange-600 hover:bg-orange-700 px-5 py-2 rounded-lg text-sm font-semibold transition-all">
-                Hire Me
+                <a href="https://github.com/claygro" target="_blank">
+                  Github
+                </a>
               </button>
             </div>
           </div>

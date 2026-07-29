@@ -1,6 +1,20 @@
 // components/MyWork.js
 const projects = [
   {
+    projectName: "create-node-express-backend",
+    description:
+      "A Node.js CLI tool that bootstraps an Express.js backend with a ready folder structure. It automatically creates controllers, models, routes, middlewares, authentication, configuration files, installs essential dependencies, sets up ES Modules, generates a .env and .gitignore file, and configures development scripts, allowing developers to start building APIs immediately.",
+    technology: [
+      "JavaScript",
+      "Node.js",
+      "Express.js",
+      "NPM",
+      "CLI",
+      "ES Modules",
+    ],
+    github: "https://github.com/claygro/create-node-express-backend",
+  },
+  {
     projectName: "Jarvis",
     description:
       "An AI-powered assistant that enables users to ask questions, generate code, and automate browser-based tasks like opening websites such as YouTube and Facebook. For now I only implement open youtube and facebook",
