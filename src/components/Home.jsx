@@ -42,7 +42,7 @@ const Home = () => {
                 Let's connect on linkedin
               </a>
             </button>
-            <a href="/ResearchDhamala-resume.pdf" download>
+            <a href="/Research-Dhamala.pdf" download>
               <button className="border border-gray-600 px-8 py-3 rounded-md font-bold hover:bg-gray-800 transition-all">
                 Download CV
               </button>

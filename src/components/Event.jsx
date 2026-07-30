@@ -1,32 +1,34 @@
 import React from "react";
 import { MapPin, Calendar, ArrowRight } from "lucide-react";
-
+import devFestPhoto from "../assets/devFestPhoto.png";
+import techJigyasha from "../assets/techJigyasha.png";
+import wordCamp from "../assets/wordCamp.jpg";
 const Event = () => {
   // Array of event objects as requested
   const eventData = [
     {
-      eventname: "Tech Innovation Summit 2026",
+      eventname: "Devfest",
       description:
-        "A keynote session discussing the future of full-stack development and real-time application security.",
-      photo:
-        "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&q=80&w=800",
+        "Attended DevFest, a developer festival organized by Google Developer Groups (GDG), where I gained valuable insights into AI, cybersecurity, servers, and other emerging technologies. Beyond the technical sessions, the event provided an excellent opportunity to network with fellow developers, build meaningful connections, and learn from industry experts.",
+      photo: devFestPhoto,
+      role: "Attende",
       location: "Kathmandu, Nepal",
     },
     {
-      eventname: "MERN Stack Workshop",
+      eventname: "Tech Jigyasha",
       description:
-        "An intensive hands-on session focusing on building scalable file management systems and secure APIs.",
-      photo:
-        "https://images.unsplash.com/photo-1540575861501-7ad058a86930?auto=format&fit=crop&q=80&w=800",
-      location: "Siddhi Vinayak Hall",
+        "Conducted a technology awareness program for 60+ students, introducing them to emerging fields in technology and inspiring curiosity about innovation. The session covered topics such as Artificial Intelligence (AI), Robotics, Software Engineering, and Cybersecurity, helping students explore potential career paths and understand the impact of technology in today's world.",
+      photo: techJigyasha,
+      role: "Speaker",
+      location: "Shiksha Bikash School, Chitwan",
     },
     {
-      eventname: "Cybersecurity & SDLC Meetup",
+      eventname: "Word camp",
       description:
-        "Connecting with local developers to discuss recent library compromises and defensive coding practices.",
-      photo:
-        "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=800",
-      location: "Virtual Conference",
+        "Attended WordCamp and learned WordPress website development, low-code/no-code website creation, and deployment using cPanel. Connected with professionals from the software engineering and WordPress communities.",
+      photo: wordCamp,
+      role: "Attende",
+      location: "Chitwan, Nepal",
     },
   ];
 
@@ -62,7 +64,7 @@ const Event = () => {
             className="group relative bg-[#1a1a1a] rounded-3xl overflow-hidden border border-gray-800 hover:border-orange-500/30 transition-all duration-500 flex flex-col h-full"
           >
             {/* Event Photo with Overlay */}
-            <div className="relative h-60 overflow-hidden">
+            <div className="relative h-82 overflow-hidden">
               <img
                 src={event.photo}
                 alt={event.eventname}
@@ -79,6 +81,9 @@ const Event = () => {
               <h3 className="text-2xl font-bold mb-4 group-hover:text-orange-500 transition-colors duration-300">
                 {event.eventname}
               </h3>
+              <p className="text-gray-400  text-lg leading-relaxed mb-6 flex-grow">
+                {event.role}
+              </p>
               <p className="text-gray-400 text-sm leading-relaxed mb-6 flex-grow">
                 {event.description}
               </p>

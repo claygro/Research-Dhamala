@@ -32,6 +32,14 @@ const Navbar = () => {
                   {link.name}
                 </a>
               ))}
+              <button className="hover:text-orange-500 transition-colors duration-300 px-3 py-2 text-sm font-medium">
+                <a
+                  href="https://www.npmjs.com/package/create-node-express-backend"
+                  target="_blank"
+                >
+                  NPM
+                </a>
+              </button>
               <button className="bg-orange-600 hover:bg-orange-700 px-5 py-2 rounded-lg text-sm font-semibold transition-all">
                 <a href="https://github.com/claygro" target="_blank">
                   Github
