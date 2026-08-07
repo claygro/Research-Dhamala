@@ -18,7 +18,7 @@ function App() {
         <Contact />
       </main>
       <footer className="py-8 text-center text-gray-500 border-t border-gray-800">
-        <p>© 2026 Portfolio. Built with React & Tailwind.</p>
+        <p>© 2026 Research Dhamala.</p>
       </footer>
     </div>
   );

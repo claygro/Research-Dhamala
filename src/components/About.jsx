@@ -7,6 +7,7 @@ import mongodb from "../assets/mongodb.png";
 import nodejs from "../assets/nodejs.png";
 import docker from "../assets/docker.png";
 import reactjs from "../assets/reactjs.png";
+import qdrant from "../assets/qdrantLogo.jpg";
 const About = () => {
   const technology = [
     {
@@ -36,6 +37,10 @@ const About = () => {
     {
       name: "Docker",
       img: docker,
+    },
+    {
+      name: "Qdrant",
+      img: qdrant,
     },
   ];
   return (
