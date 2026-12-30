@@ -34,7 +34,6 @@ const Home = () => {
           </div>
 
           <div className="flex space-x-4 pt-6">
-            
             <button className="bg-orange-600 px-8 py-3 rounded-md font-bold hover:bg-orange-700 transition-all">
               <a
                 href="https://www.linkedin.com/in/research-dhamala-448b27398/"
@@ -43,7 +42,7 @@ const Home = () => {
                 Let's connect on linkedin
               </a>
             </button>
-            <a href="/Research-Dhamala.pdf" download>
+            <a href="/ResearchDhamala-resume.pdf" download>
               <button className="border border-gray-600 px-8 py-3 rounded-md font-bold hover:bg-gray-800 transition-all">
                 Download CV
               </button>
